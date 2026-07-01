@@ -4,9 +4,23 @@
   "description": "Real-time code collaboration with random strangers",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node --test tests/*.test.js",
+    "lint": "echo 'Add eslint config'"
+  },
+  "engines": {
+    "node": ">=18.0.0"
   },
   "dependencies": {
     "ws": "^8.16.0"
-  }
+  },
+  "devDependencies": {},
+  "private": true,
+  "license": "GPL-3.0-or-later",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AKUMA-creator-ng/Real-time-collab-with-strangers"
+  },
+  "keywords": ["collaboration", "real-time", "websocket", "code-editor"]
 }
