@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" width="1000" height="380" role="img" aria-labelledby="title desc">
+  <title id="title">Stranger Code pairing demo</title>
+  <desc id="desc">Browser mockup of two anonymous users paired in a shared code editor with a chat sidebar and language selector.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070b0e"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <style>
+      text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .line { animation: appear 0.3s ease-out both; }
+      .l1 { animation-delay: 0.2s; } .l2 { animation-delay: 0.8s; } .l3 { animation-delay: 1.4s; } .l4 { animation-delay: 2.0s; }
+      .pulse { animation: pulse 2s ease-in-out infinite; }
+      .cursor { animation: blink 1s steps(1) infinite; }
+      @keyframes appear { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes pulse { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) { .line,.pulse,.cursor { animation: none !important; opacity: 1; } }
+    </style>
+  </defs>
+  <rect width="1000" height="380" fill="url(#bg)"/>
+  <rect x="24" y="20" width="952" height="340" rx="14" fill="#0b1014" stroke="#2a343d" stroke-width="2"/>
+  <path d="M24 62 H976" stroke="#2a343d" stroke-width="1"/>
+  <circle cx="52" cy="41" r="6" fill="#ff5f57"/><circle cx="74" cy="41" r="6" fill="#febc2e"/><circle cx="96" cy="41" r="6" fill="#28c840"/>
+  <text x="124" y="47" font-size="14" fill="#8b949e">localhost:3000 - stranger code</text>
+  <text class="line l1" x="56" y="96" font-size="14" fill="#8b949e">status</text>
+  <rect x="120" y="80" width="156" height="24" rx="12" fill="#10241a" stroke="#50fa7b"/>
+  <circle cx="134" cy="92" r="4" fill="#50fa7b" class="pulse"/>
+  <text x="146" y="97" font-size="13" fill="#50fa7b">paired: 9b21c0a4</text>
+  <rect x="56" y="118" width="600" height="216" rx="10" fill="#0d1117" stroke="#2a343d"/>
+  <path d="M56 154 H656" stroke="#2a343d" stroke-width="1"/>
+  <text x="72" y="144" font-size="13" fill="#8be9fd">editor.py</text>
+  <rect x="546" y="130" width="96" height="18" rx="4" fill="#151d24" stroke="#2a343d"/>
+  <text x="556" y="144" font-size="11" fill="#e6edf3">Python</text>
+  <text class="line l2" x="76" y="180" font-size="15" fill="#bd93f9">def</text>
+  <text class="line l2" x="108" y="180" font-size="15" fill="#e6edf3">greet(name):</text>
+  <text class="line l3" x="96" y="208" font-size="15" fill="#febc2e">return</text>
+  <text class="line l3" x="148" y="208" font-size="15" fill="#e6edf3">f"hello, {name}"</text>
+  <text class="line l4" x="76" y="236" font-size="15" fill="#e6edf3">print(greet("world"))</text>
+  <rect class="cursor" x="242" y="224" width="8" height="17" fill="#8be9fd"/>
+  <rect x="676" y="118" width="248" height="216" rx="10" fill="#0d1117" stroke="#2a343d"/>
+  <path d="M676 154 H924" stroke="#2a343d" stroke-width="1"/>
+  <text x="692" y="144" font-size="13" fill="#8be9fd">chat</text>
+  <text class="line l2" x="692" y="182" font-size="12" fill="#8b949e">system</text>
+  <text class="line l2" x="692" y="200" font-size="13" fill="#e6edf3">Connected with 9b21c0a4</text>
+  <text class="line l3" x="692" y="232" font-size="12" fill="#bd93f9">partner</text>
+  <text class="line l3" x="692" y="250" font-size="13" fill="#e6edf3">hi, want to split this?</text>
+  <rect x="692" y="286" width="216" height="30" rx="6" fill="#151d24" stroke="#2a343d"/>
+  <text x="704" y="306" font-size="12" fill="#8b949e">type a message...</text>
+  <text x="56" y="352" font-size="13" fill="#8b949e">code updates and cursor positions are relayed to your partner</text>
+</svg>
